@@ -1,0 +1,10 @@
+# OSINT
+.env
+.venv/
+node_modules/
+__pycache__/
+dist/
+*.pyc
+logs/
+data/uploads/
+data/sessions.json

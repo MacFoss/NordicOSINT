@@ -1,0 +1,167 @@
+.binary-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  pointer-events: all;
+  opacity: 1;
+  transition: opacity 1.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.binary-overlay--fading {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.binary-overlay__canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.binary-overlay__vignette {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    ellipse 70% 60% at 50% 45%,
+    transparent 30%,
+    rgba(4, 8, 16, 0.35) 100%
+  );
+  pointer-events: none;
+}
+
+/* ── Fremdriftsbokser over binærregn ── */
+.progress-boxes {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.progress-box {
+  position: absolute;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  max-width: min(280px, 42vw);
+  padding: 0.65rem 1rem;
+  background: rgba(14, 22, 38, 0.82);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(79, 140, 255, 0.35);
+  border-radius: 12px;
+  box-shadow:
+    0 8px 28px rgba(0, 0, 0, 0.35),
+    0 0 24px rgba(79, 140, 255, 0.12);
+  transform: translateY(8px) scale(0.96);
+  opacity: 0;
+}
+
+.progress-box--left {
+  transform-origin: left center;
+}
+
+.progress-box--right {
+  transform-origin: right center;
+}
+
+.progress-box--enter {
+  animation: progressBoxIn 0.45s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.progress-box--visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+.progress-box--exit {
+  animation: progressBoxOut 0.4s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+.progress-box__pulse {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent, #4f8cff);
+  flex-shrink: 0;
+  box-shadow: 0 0 10px rgba(79, 140, 255, 0.7);
+  animation: progressPulse 1.4s ease-in-out infinite;
+}
+
+.progress-box__text {
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: rgba(238, 243, 251, 0.95);
+  line-height: 1.35;
+  letter-spacing: 0.01em;
+}
+
+@keyframes progressBoxIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.92);
+    filter: blur(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    filter: blur(0);
+  }
+}
+
+@keyframes progressBoxOut {
+  from {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(-10px) scale(0.94);
+    filter: blur(3px);
+  }
+}
+
+@keyframes progressPulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.5;
+    transform: scale(0.75);
+  }
+}
+
+@media (max-width: 600px) {
+  .progress-box {
+    max-width: min(240px, 78vw);
+    padding: 0.55rem 0.8rem;
+    font-size: 0.78rem;
+  }
+
+  .progress-box__text {
+    font-size: 0.76rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .progress-box--enter,
+  .progress-box--exit {
+    animation: none;
+  }
+
+  .progress-box--visible {
+    left: 50% !important;
+    top: 50% !important;
+    transform: translate(-50%, -50%);
+  }
+
+  .progress-box__pulse {
+    animation: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .binary-overlay {
+    transition-duration: 0.4s;
+  }
+}
