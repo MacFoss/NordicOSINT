@@ -8,3 +8,6 @@ dist/
 logs/
 data/uploads/
 data/sessions.json
+
+# Google App Engine generated folder
+appengine-generated/
