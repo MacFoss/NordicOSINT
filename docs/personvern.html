@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Personvernerklæring — Nordic OSINT</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <a class="back" href="index.html">← Nordic OSINT</a>
+
+    <header>
+      <h1>Personvernerklæring</h1>
+      <p class="lead">Sist oppdatert: 29. juni 2026</p>
+    </header>
+
+    <section class="card">
+      <h2>1. Behandlingsansvarlig</h2>
+      <p><strong>Ketil Fossum / JK ProFoto</strong><br>
+      Organisasjonsnummer: 933 815 889<br>
+      E-post: <a href="mailto:ketil.fossum@gmail.com">ketil.fossum@gmail.com</a></p>
+    </section>
+
+    <section class="card">
+      <h2>2. Hva er Nordic OSINT?</h2>
+      <p>Nordic OSINT er en app for samtykkebasert bakgrunnsundersøkelse (OSINT) rettet mot rekruttering og HR i Norden. Appen genererer søkelenker til offentlige kilder og kan kjøre automatiserte søk via vår backend.</p>
+    </section>
+
+    <section class="card">
+      <h2>3. Hvilke opplysninger behandles?</h2>
+      <h3>3.1 Brukerkonto</h3>
+      <ul>
+        <li>E-postadresse (innlogging via Firebase Authentication)</li>
+        <li>Bruker-ID (Firebase UID)</li>
+      </ul>
+      <h3>3.2 Undersøkelsesdata (kandidat)</h3>
+      <ul>
+        <li>Fullt navn, e-post, telefon, notater</li>
+        <li>Bekreftelse på samtykke</li>
+        <li>Søkelenker, resultater, tidsstempel og undersøkelses-ID</li>
+      </ul>
+      <h3>3.3 Tekniske data</h3>
+      <p>Standard HTTP-forespørsler til vår API (IP-adresse kan logges midlertidig på server).</p>
+      <p class="muted">Vi samler ikke inn posisjon, kontakter fra telefonen, annonse-ID eller analyseverktøy-sporing i appen.</p>
+    </section>
+
+    <section class="card">
+      <h2>4. Formål</h2>
+      <ul>
+        <li>Levere og lagre undersøkelser</li>
+        <li>Autentisere brukere</li>
+        <li>Kjøre valgfrie automatiserte søk i skyen</li>
+        <li>Generere PDF-rapporter</li>
+        <li>Drift, feilsøking og sikkerhet</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>5. Rettslig grunnlag</h2>
+      <ul>
+        <li><strong>Samtykke</strong> — bekreftelse på kandidatens skriftlige samtykke</li>
+        <li><strong>Avtale</strong> — bruk av app og konto</li>
+        <li><strong>Berettiget interesse</strong> — sikker drift</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>6. Hvor lagres data?</h2>
+      <ul>
+        <li><strong>Google Firebase</strong> (Firestore, Authentication)</li>
+        <li><strong>Google Cloud Run</strong> — backend i Europa (europe-west1)</li>
+        <li><strong>Lokalt på enheten</strong> — kopi av undersøkelser</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>7. Deling med tredjeparter</h2>
+      <p>Vi selger ikke personopplysninger. Data deles med Google (Firebase/Cloud) som databehandler, og med offentlige nettsteder når du åpner søkelenker eller sky-moduler bruker åpne API-er.</p>
+    </section>
+
+    <section class="card">
+      <h2>8. Lagringstid</h2>
+      <p>Data lagres til du sletter undersøkelsen eller ber om sletting av konto, med mindre lengre lagring er nødvendig av lov.</p>
+    </section>
+
+    <section class="card">
+      <h2>9. Dine rettigheter</h2>
+      <p>Du har rett til innsyn, retting, sletting, begrensning, dataportabilitet og å protestere mot behandling. Kontakt oss på e-post over.</p>
+    </section>
+
+    <section class="card">
+      <h2>10. Sikkerhet</h2>
+      <p>Vi bruker kryptering (HTTPS), autentisering med Firebase-tokens og tilgangsstyring i skyen.</p>
+    </section>
+
+    <section class="card">
+      <h2>11. Barn</h2>
+      <p>Appen er ikke rettet mot barn under 17 år.</p>
+    </section>
+
+    <section class="card">
+      <h2>12. Endringer</h2>
+      <p>Vi kan oppdatere denne erklæringen. Vesentlige endringer varsles i appen eller på denne siden.</p>
+    </section>
+
+    <section class="card">
+      <h2>13. Klage</h2>
+      <p>Du kan klage til <a href="https://www.datatilsynet.no">Datatilsynet</a>.</p>
+    </section>
+
+    <footer>
+      <p><a href="support.html">Brukerstøtte</a> · © 2026 Ketil Fossum / JK ProFoto</p>
+    </footer>
+  </main>
+</body>
+</html>

@@ -107,18 +107,16 @@ osint,bakgrunnssjekk,rekruttering,brreg,proff,lovdata,norge,sweden,denmark,finla
 
 ## Support URL
 
-App Store **krever** en gyldig URL (ikke bare e-post). Host `PrivacyPolicy.html` og en enkel support-side, f.eks.:
+GitHub Pages (etter aktivering under repo → Settings → Pages → **main** / **/docs**):
 
 ```
-https://jkprofoto.no/nordicosint/support
+https://macfoss.github.io/NordicOSINT/support.html
 ```
-
-Eller GitHub Pages / Netlify om du ikke har eget domene ennå.
 
 **Support-side — minimumstekst:**
 
 > **Nordic OSINT — brukerstøtte**  
-> E-post: ketil.fossum@gmail.com (eller bedriftens support-adresse)  
+> E-post: ketil.fossum@gmail.com  
 > Svar innen 2 virkedager.  
 > For personvern: se Personvernerklæring på samme nettsted.
 
@@ -127,7 +125,7 @@ Eller GitHub Pages / Netlify om du ikke har eget domene ennå.
 ## Marketing URL (valgfritt)
 
 ```
-https://jkprofoto.no
+https://macfoss.github.io/NordicOSINT/
 ```
 
 ---
@@ -135,10 +133,8 @@ https://jkprofoto.no
 ## Privacy Policy URL (påkrevd)
 
 ```
-https://jkprofoto.no/nordicosint/personvern
+https://macfoss.github.io/NordicOSINT/personvern.html
 ```
-
-Se `PrivacyPolicy-no.md` i samme mappe — publiser denne som HTML på URL-en over.
 
 ---
 
